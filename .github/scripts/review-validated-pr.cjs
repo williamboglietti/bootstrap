@@ -15,7 +15,7 @@ const REVIEWER = "github-actions[bot]";
 // A change in their BASE version requires human reception of this contract;
 // do not infer a new policy from PR-controlled YAML or accept unknown CI jobs.
 const CI_CONTRACT = [
-    {path: ".github/workflows/verification.yml", sha256: "21ea1118b2102d3c8cdef58a821d7ab0b259b1d20f9e3c38f24772437ecc543f",
+    {path: ".github/workflows/verification.yml", sha256: "7b605900b1384b7a7b8890ac1f957a4f1d5c8566712180b3b2cbadb0700e2e40",
         checks: ["shellcheck", "automation.sh (debian:13)", "automation.sh (ubuntu:24.04)", "review-policy"],
         applies: () => true},
 ];
